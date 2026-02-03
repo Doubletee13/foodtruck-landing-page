@@ -513,6 +513,7 @@ footer hr{
     align-items: center;
     padding: 20px;
     margin-top: 40px;
+    
 }
 .footer-wrapper{
     display: grid;
@@ -523,8 +524,10 @@ footer hr{
 }
 .footer-green-leaf{
     position: absolute;
-    bottom:-60px;
+    bottom:0;
     right: 0;
+    width: 12%;
+    height: auto;
 }
 footer{
     position: relative;
