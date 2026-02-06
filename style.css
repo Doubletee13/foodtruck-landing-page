@@ -430,7 +430,7 @@ nav form{
     position: relative;
 }
 .creative-process{
-    background-image: url(assets/Restraind\ creative\ Process.png);
+    background-image: linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2)), url(assets/Restraind\ creative\ Process.png);
     height: 589px;
     background-repeat: no-repeat;
     margin-top: 150px;
